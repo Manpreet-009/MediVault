@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MediVault</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body class="home-bg">
+
+    <div class="glass-container large animate__animated animate__fadeInDown">
+        <h1>MediVault</h1>
+        <p>Manage patient records securely & efficiently</p>
+        <a href="/login" class="btn">Get Started</a>
+        <a href="/emergency" class="btn" style="background:#ff4d4d;">Emergency Access</a>
+    </div>
+
+    <div class="features-section">
+        <div class="feature animate__animated animate__fadeInLeft animate__delay-1s">
+            <h2>Secure Storage</h2>
+            <p>All patient records are stored safely and can be accessed anytime.</p>
+        </div>
+        <div class="feature animate__animated animate__fadeInLeft animate__delay-2s">
+            <h2>Emergency Access</h2>
+            <p>Quick access to critical patient details during emergencies.</p>
+        </div>
+        <div class="feature animate__animated animate__fadeInLeft animate__delay-3s">
+            <h2>Document Management</h2>
+            <p>Upload and manage patient reports, prescriptions, and files easily.</p>
+        </div>
+    </div>
+
+</body>
+</html>

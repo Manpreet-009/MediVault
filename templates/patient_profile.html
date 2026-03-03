@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Profile - MediVault</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dashboard-bg">
+
+    <div class="glass-container large">
+        <h1>Patient Profile</h1>
+        <p><strong>Name:</strong> {{ patient.name }}</p>
+        <p><strong>Age:</strong> {{ patient.age }}</p>
+        <p><strong>Blood Group:</strong> {{ patient.blood }}</p>
+        <p><strong>Disease:</strong> {{ patient.disease }}</p>
+
+        <h3>Uploaded Document:</h3>
+        {% if patient.document %}
+            <a href="/uploads/{{ patient.document }}" target="_blank">{{ patient.document }}</a>
+        {% else %}
+            <p>No document uploaded.</p>
+        {% endif %}
+
+        <br><br>
+        <a href="/dashboard" class="btn">Back to Dashboard</a>
+    </div>
+
+</body>
+</html>

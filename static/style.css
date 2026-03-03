@@ -1,0 +1,230 @@
+/* Import modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+/* Backgrounds */
+.home-bg, .dashboard-bg, .form-bg {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("/static/bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Glass Effect */
+.glass-container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    margin-top: 50px;
+    color: white;
+}
+
+.glass-container.large {
+    width: 800px;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 198, 255, 0.7);
+}
+
+/* Form Inputs */
+form input, form select, form input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    text-align: left;
+}
+
+th {
+    font-weight: 600;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Back link */
+.back-link {
+    color: #00c6ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Features Section */
+.features-section {
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 0;
+    flex-wrap: wrap;
+    width: 90%;
+}
+
+.feature {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    width: 250px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 198, 255, 0.7);
+}
+
+.feature h2 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.feature p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+    .features-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .glass-container.large {
+        width: 90%;
+    }
+}
+/* File input styling */
+form input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.1);
+    color: white;
+    cursor: pointer;
+}
+input[type="file"] {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+}
+/* Flash messages */
+ul li.success {
+    background-color: #4caf50;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: white;
+    list-style: none;
+}
+
+ul li.error {
+    background-color: #f44336;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: white;
+    list-style: none;
+}
+
+/* Table hover effect */
+table tr:hover {
+    background: rgba(0,198,255,0.2);
+    transition: 0.3s ease;
+}
+
+/* Buttons hover (applies to dashboard/profile) */
+.btn {
+    font-weight: 600;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0,198,255,0.7);
+}
+
+/* Glass container hover effect */
+.glass-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,198,255,0.5);
+    transition: 0.3s ease;
+}
